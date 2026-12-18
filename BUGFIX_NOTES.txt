@@ -1,0 +1,9 @@
+Book Manager API — SQLite testing build
+
+This build removes the mandatory Neon/PostgreSQL connection. The API now
+stores hosted accounts, sessions, and per-user books in SQLite.
+
+No Gmail, SMTP, email verification, or DATABASE_URL is required.
+
+IMPORTANT: Render free instances have ephemeral storage. This is for testing,
+not permanent customer data. Database file: data/cloud_books.db.
